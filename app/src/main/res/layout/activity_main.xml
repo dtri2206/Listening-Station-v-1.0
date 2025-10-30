@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/bg_start">
+
+    <LinearLayout
+        android:orientation="vertical"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center_horizontal"
+        android:padding="24dp">
+
+        <!-- 🕊 Tiêu đề -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="🌿 Chào mừng đến với Trạm Lắng Nghe\nXin vui lòng chọn nhu cầu hỗ trợ bạn cần."
+            android:textAlignment="center"
+            android:textColor="#333333"
+            android:textSize="24sp"
+            android:padding="12dp"
+            android:lineSpacingExtra="4dp"
+            android:fontFamily="sans-serif-medium" />
+
+        <!-- Lưới 2 cột -->
+        <GridLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:columnCount="2"
+            android:orientation="horizontal"
+            android:columnOrderPreserved="false"
+            android:useDefaultMargins="true"
+            android:layout_marginTop="12dp"
+            android:alignmentMode="alignBounds"
+            android:rowOrderPreserved="false"
+            android:gravity="center">
+
+            <Button
+                android:id="@+id/btnYTe"
+                style="@style/MainButtonStyle"
+                android:backgroundTint="#59B9E0"
+                android:text="🏥 Y TẾ KHẨN CẤP" />
+
+            <Button
+                android:id="@+id/btnChayThan"
+                style="@style/MainButtonStyle"
+                android:backgroundTint="#59B9E0"
+                android:text="💉 GIÚP NGƯỜI CHẠY THẬN" />
+
+            <Button
+                android:id="@+id/btnHocBong"
+                style="@style/MainButtonStyle"
+                android:backgroundTint="#59B9E0"
+                android:text="🎓 HỌC BỔNG" />
+
+            <Button
+                android:id="@+id/btnXeBaBanh"
+                style="@style/MainButtonStyle"
+                android:backgroundTint="#59B9E0"
+                android:text="🛵 XE BA BÁNH" />
+        </GridLayout>
+
+        <!-- Nút cứu trợ ở giữa -->
+        <Button
+            android:id="@+id/btnCuuTro"
+            style="@style/MainButtonStyle"
+            android:backgroundTint="#59B9E0"
+            android:text="🚨 CỨU TRỢ KHẨN CẤP"
+            android:layout_gravity="center"
+            android:layout_marginTop="16dp" />
+
+    </LinearLayout>
+</ScrollView>

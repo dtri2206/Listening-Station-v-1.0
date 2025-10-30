@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/bg_bongsen">
+
+    <!-- Video nền -->
+    <com.example.myapplication.FullScreenVideoView
+        android:id="@+id/videoViewIdle"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:keepScreenOn="true"
+        android:visibility="invisible" />
+
+    <!-- Dòng chữ "Chạm để tiếp tục" -->
+    <TextView
+        android:id="@+id/tvMessage"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Chạm để tiếp tục"
+        android:textColor="#FFFFFF"
+        android:textStyle="bold"
+        android:textSize="50sp"
+        android:gravity="center"
+        android:layout_gravity="bottom"
+        android:layout_marginBottom="100dp"
+        android:shadowColor="#80000000"
+        android:shadowDx="2"
+        android:shadowDy="2"
+        android:shadowRadius="4"
+        android:padding="16dp" />
+</FrameLayout>

@@ -1,0 +1,2 @@
+val inputStream = resources.openRawResource(R.raw.service_account)
+val googleCredentials = GoogleCredentials.fromStream(inputStream)

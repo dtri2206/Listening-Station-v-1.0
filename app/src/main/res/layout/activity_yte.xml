@@ -1,0 +1,320 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/bg_start"
+    android:orientation="vertical">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <!-- 🕊 Lời chào -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="\n🌿 Y TẾ KHẨN CẤP\nEm là Trợ lý Trạm Lắng Nghe. Em xin phép được hỏi vài thông tin để có thể kết nối hỗ trợ tốt hơn nhé."
+            android:textAlignment="center"
+            android:textColor="#333333"
+            android:textSize="18sp"
+            android:padding="12dp"
+            android:lineSpacingExtra="4dp"
+            android:fontFamily="sans-serif-medium" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:padding="16dp">
+
+            <!-- Cột trái: Thông tin chung -->
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:orientation="vertical"
+                android:paddingEnd="8dp">
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="🌿 THÔNG TIN CHUNG"
+                    android:textColor="#444"
+                    android:textStyle="bold"
+                    android:textSize="18sp"
+                    android:layout_marginBottom="16dp" />
+
+                <!-- Họ tên -->
+                <TextView android:text="🧍 Họ và tên:" style="@style/LabelStyle"/>
+                <LinearLayout style="@style/FieldRow">
+                    <EditText
+                        android:id="@+id/etHoTen"
+                        style="@style/EditStyle"
+                        android:hint="Nhập họ và tên" />
+                    <ImageButton
+                        android:id="@+id/btnVoiceHoTen"
+                        style="@style/MicButtonStyle"/>
+                </LinearLayout>
+
+                <!-- Giới tính -->
+                <TextView android:text="🚻 Giới tính:" style="@style/LabelStyle"/>
+                <RadioGroup
+                    android:id="@+id/rgGioiTinh"
+                    android:orientation="horizontal"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginBottom="8dp">
+                    <RadioButton android:id="@+id/rbNam" android:text="Nam" style="@style/LabelStyle"/>
+                    <RadioButton android:id="@+id/rbNu" android:text="Nữ" style="@style/LabelStyle"/>
+                    <RadioButton android:id="@+id/rbKhac" android:text="Khác" style="@style/LabelStyle"/>
+                </RadioGroup>
+                <Button
+                    android:id="@+id/btnGioiTinh"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Xác nhận giới tính"
+                    android:backgroundTint="#aaaa84"
+                    android:textColor="#FFFFFF"
+                    android:textStyle="bold"/>
+
+                <!-- Năm sinh -->
+                <TextView android:text="🎂 Năm sinh:" style="@style/LabelStyle"/>
+                <LinearLayout style="@style/FieldRow">
+                    <EditText
+                        android:id="@+id/etNamSinh"
+                        style="@style/EditStyle"
+                        android:hint="Ví dụ: 1980"
+                        android:inputType="number"/>
+                    <ImageButton
+                        android:id="@+id/btnVoiceNamSinh"
+                        style="@style/MicButtonStyle"/>
+                </LinearLayout>
+
+                <!-- Số điện thoại -->
+                <TextView android:text="📞 Số điện thoại:" style="@style/LabelStyle" />
+                <LinearLayout style="@style/FieldRow">
+                    <EditText
+                        android:id="@+id/etDienThoai"
+                        style="@style/EditStyle"
+                        android:inputType="phone"
+                        android:hint="Nhập số điện thoại" />
+                    <ImageButton
+                        android:id="@+id/btnVoiceDienThoai"
+                        style="@style/MicButtonStyle" />
+                </LinearLayout>
+
+                <!-- Nghề nghiệp -->
+                <TextView android:text="💼 Nghề nghiệp:" style="@style/LabelStyle"/>
+                <LinearLayout style="@style/FieldRow">
+                    <EditText
+                        android:id="@+id/etNgheNghiep"
+                        style="@style/EditStyle"
+                        android:hint="Ví dụ: buôn bán, công nhân..." />
+                    <ImageButton
+                        android:id="@+id/btnVoiceNgheNghiep"
+                        style="@style/MicButtonStyle"/>
+                </LinearLayout>
+
+                <!-- Thu nhập chính -->
+                <TextView android:text="💰 Thu nhập chính:" style="@style/LabelStyle"/>
+                <LinearLayout style="@style/FieldRow">
+                    <EditText
+                        android:id="@+id/etThuNhap"
+                        style="@style/EditStyle"
+                        android:hint="Ví dụ: 5 triệu/tháng" />
+                    <ImageButton
+                        android:id="@+id/btnVoiceThuNhap"
+                        style="@style/MicButtonStyle"/>
+                </LinearLayout>
+
+                <!-- Thu nhập khác -->
+                <TextView android:text="🌾 Thu nhập khác (ruộng, vườn, trợ cấp,…):" style="@style/LabelStyle" />
+                <LinearLayout style="@style/FieldRow">
+                    <EditText
+                        android:id="@+id/etThuNhapKhac"
+                        style="@style/EditStyle"
+                        android:hint="Nhập thêm nếu có" />
+                    <ImageButton
+                        android:id="@+id/btnVoiceThuNhapKhac"
+                        style="@style/MicButtonStyle" />
+                </LinearLayout>
+
+                <!-- Dân tộc -->
+                <TextView android:text="🏞️ Dân tộc:" style="@style/LabelStyle" />
+                <LinearLayout style="@style/FieldRow">
+                    <EditText
+                        android:id="@+id/etDanToc"
+                        style="@style/EditStyle"
+                        android:hint="Ví dụ: Kinh, Hoa, Khmer..." />
+                    <ImageButton
+                        android:id="@+id/btnVoiceDanToc"
+                        style="@style/MicButtonStyle" />
+                </LinearLayout>
+
+                <!-- Địa chỉ -->
+                <TextView android:text="🏠 Địa chỉ thường trú:" style="@style/LabelStyle"/>
+                <LinearLayout style="@style/FieldRow">
+                    <EditText
+                        android:id="@+id/etThuongTru"
+                        style="@style/EditStyle"
+                        android:hint="Nhập địa chỉ" />
+                    <ImageButton
+                        android:id="@+id/btnVoiceThuongTru"
+                        style="@style/MicButtonStyle"/>
+                </LinearLayout>
+
+                <!-- Địa chỉ đang sinh sống -->
+                <TextView android:text="🏡 Địa chỉ đang sinh sống:" style="@style/LabelStyle" />
+                <LinearLayout style="@style/FieldRow">
+                    <EditText
+                        android:id="@+id/etDangSong"
+                        style="@style/EditStyle"
+                        android:hint="Nhập địa chỉ hiện tại" />
+                    <ImageButton
+                        android:id="@+id/btnVoiceDangSong"
+                        style="@style/MicButtonStyle" />
+                </LinearLayout>
+
+                <!-- Xác nhận hoàn cảnh -->
+                <TextView android:text="📄 Giấy xác nhận hoàn cảnh:" style="@style/LabelStyle"/>
+                <RadioGroup
+                    android:id="@+id/rgGiayXacNhan"
+                    android:orientation="vertical"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginBottom="8dp">
+                    <RadioButton android:id="@+id/rbNgheo" android:text="Hộ nghèo" style="@style/LabelStyle"/>
+                    <RadioButton android:id="@+id/rbCanNgheo" android:text="Hộ cận nghèo" style="@style/LabelStyle"/>
+                    <RadioButton android:id="@+id/rbKhoKhan" android:text="Hoàn cảnh khó khăn" style="@style/LabelStyle"/>
+                    <RadioButton android:id="@+id/rbKhongCo" android:text="Không có" style="@style/LabelStyle"/>
+                </RadioGroup>
+                <Button
+                    android:id="@+id/btnGiayXacNhan"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Xác nhận thông tin hoàn cảnh"
+                    android:backgroundTint="#aaaa84"
+                    android:textColor="#FFFFFF"
+                    android:textStyle="bold"
+                    android:layout_marginLeft="10dp"/>
+
+            </LinearLayout> <!-- End Cột trái: Thông tin chung -->
+
+            <!-- Cột phải: Thông tin y tế khẩn cấp -->
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:orientation="vertical"
+                android:paddingStart="8dp">
+
+                <TextView
+                    android:text="🏥 Y TẾ KHẨN CẤP"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:textColor="#444"
+                    android:textStyle="bold"
+                    android:textSize="18sp"
+                    android:layout_marginBottom="16dp"/>
+
+                <!-- Bệnh viện -->
+                <TextView android:text="🏥 Bệnh nhân đang điều trị tại bệnh viện nào?" style="@style/LabelStyle"/>
+                <LinearLayout style="@style/FieldRow">
+                    <EditText
+                        android:id="@+id/etBenhVien"
+                        style="@style/EditStyle"
+                        android:hint="Nhập tên bệnh viện" />
+                    <ImageButton
+                        android:id="@+id/btnVoiceBenhVien"
+                        style="@style/MicButtonStyle"/>
+                </LinearLayout>
+
+                <!-- Chẩn đoán -->
+                <TextView android:text="🩺 Chẩn đoán bệnh là gì?" style="@style/LabelStyle"/>
+                <LinearLayout style="@style/FieldRow">
+                    <EditText
+                        android:id="@+id/etChanDoan"
+                        style="@style/EditStyle"
+                        android:hint="Ví dụ: Suy thận, ung thư gan..." />
+                    <ImageButton
+                        android:id="@+id/btnVoiceChanDoan"
+                        style="@style/MicButtonStyle"/>
+                </LinearLayout>
+
+                <!-- Thời gian điều trị -->
+                <TextView android:text="⏳ Đã điều trị bao lâu?" style="@style/LabelStyle"/>
+                <LinearLayout style="@style/FieldRow">
+                    <EditText
+                        android:id="@+id/etThoiGian"
+                        style="@style/EditStyle"
+                        android:hint="Ví dụ: 3 tháng, 1 năm..." />
+                    <ImageButton
+                        android:id="@+id/btnVoiceThoiGian"
+                        style="@style/MicButtonStyle"/>
+                </LinearLayout>
+
+                <!-- BHYT -->
+                <TextView android:text="💳 Bảo hiểm y tế (BHYT):" style="@style/LabelStyle"/>
+                <LinearLayout style="@style/FieldRow">
+                    <EditText
+                        android:id="@+id/etBHYT"
+                        style="@style/EditStyle"
+                        android:hint="Nếu có: diện gì? Nếu không: đã mua chưa?" />
+                    <ImageButton
+                        android:id="@+id/btnVoiceBHYT"
+                        style="@style/MicButtonStyle"/>
+                </LinearLayout>
+
+                <!-- Chi phí -->
+                <TextView android:text="💰 Chi phí điều trị hiện tại:" style="@style/LabelStyle"/>
+                <LinearLayout style="@style/FieldRow">
+                    <EditText
+                        android:id="@+id/etChiPhi"
+                        style="@style/EditStyle"
+                        android:hint="Tổng chi phí ước tính..." />
+                    <ImageButton
+                        android:id="@+id/btnVoiceChiPhi"
+                        style="@style/MicButtonStyle"/>
+                </LinearLayout>
+
+                <!-- Gia đình đã đóng -->
+                <TextView android:text="💵 Gia đình đã đóng được bao nhiêu?" style="@style/LabelStyle"/>
+                <LinearLayout style="@style/FieldRow">
+                    <EditText
+                        android:id="@+id/etDaDong"
+                        style="@style/EditStyle"
+                        android:hint="Ví dụ: 5 triệu, 10 triệu..." />
+                    <ImageButton
+                        android:id="@+id/btnVoiceDaDong"
+                        style="@style/MicButtonStyle"/>
+                </LinearLayout>
+
+                <!-- Cần hỗ trợ -->
+                <TextView android:text="🤝 Số tiền cần hỗ trợ:" style="@style/LabelStyle"/>
+                <LinearLayout style="@style/FieldRow">
+                    <EditText
+                        android:id="@+id/etHoTro"
+                        style="@style/EditStyle"
+                        android:hint="Ví dụ: 15 triệu..." />
+                    <ImageButton
+                        android:id="@+id/btnVoiceHoTro"
+                        style="@style/MicButtonStyle"/>
+                </LinearLayout>
+
+                <!-- Nút hoàn tất -->
+                <Button
+                    android:id="@+id/btnHoanTat"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="💚 Lưu thông tin &amp; xem tóm tắt"
+                    android:backgroundTint="#81C784"
+                    android:textColor="#FFFFFF"
+                    android:textStyle="bold"
+                    android:layout_marginTop="8dp"/>
+            </LinearLayout>
+        </LinearLayout>
+
+    </LinearLayout>
+</ScrollView>

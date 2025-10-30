@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#FAFAFA">
+
+    <LinearLayout
+        android:orientation="vertical"
+        android:padding="24dp"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <TextView
+            android:text="🛵 XE BA BÁNH\nAnh/chị vui lòng chia sẻ vài thông tin để Trạm Lắng Nghe hiểu rõ hoàn cảnh và hỗ trợ tốt nhất nhé."
+            android:textColor="#444"
+            android:textSize="18sp"
+            android:paddingBottom="24dp"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"/>
+
+        <TextView android:text="♿️ Tình trạng khuyết tật" style="@style/LabelStyle"/>
+        <LinearLayout style="@style/FieldRow">
+            <EditText android:id="@+id/etKhuyetTat" style="@style/EditStyle" android:hint="Ví dụ: Khuyết tật chân trái"/>
+            <ImageButton android:id="@+id/btnVoiceKhuyetTat" style="@style/MicButtonStyle"/>
+        </LinearLayout>
+
+        <TextView android:text="💼 Công việc hiện tại" style="@style/LabelStyle"/>
+        <LinearLayout style="@style/FieldRow">
+            <EditText android:id="@+id/etCongViec" style="@style/EditStyle" android:hint="Ví dụ: Bán vé số"/>
+            <ImageButton android:id="@+id/btnVoiceCongViec" style="@style/MicButtonStyle"/>
+        </LinearLayout>
+
+        <TextView android:text="💰 Thu nhập trung bình" style="@style/LabelStyle"/>
+        <LinearLayout style="@style/FieldRow">
+            <EditText android:id="@+id/etThuNhap" style="@style/EditStyle" android:hint="Ví dụ: 3 triệu/tháng"/>
+            <ImageButton android:id="@+id/btnVoiceThuNhap" style="@style/MicButtonStyle"/>
+        </LinearLayout>
+
+        <TextView android:text="🚲 Phương tiện hiện đang sử dụng" style="@style/LabelStyle"/>
+        <LinearLayout style="@style/FieldRow">
+            <EditText android:id="@+id/etPhuongTien" style="@style/EditStyle" android:hint="Xe lăn, xe đạp, xe ba bánh cũ..."/>
+            <ImageButton android:id="@+id/btnVoicePhuongTien" style="@style/MicButtonStyle"/>
+        </LinearLayout>
+
+        <TextView android:text="📏 Quãng đường di chuyển trung bình mỗi ngày" style="@style/LabelStyle"/>
+        <LinearLayout style="@style/FieldRow">
+            <EditText android:id="@+id/etQuangDuong" style="@style/EditStyle" android:hint="Ví dụ: 5 km/ngày"/>
+            <ImageButton android:id="@+id/btnVoiceQuangDuong" style="@style/MicButtonStyle"/>
+        </LinearLayout>
+
+        <TextView android:text="🌟 Lý do mong muốn có xe mới" style="@style/LabelStyle"/>
+        <LinearLayout style="@style/FieldRow">
+            <EditText android:id="@+id/etLyDo" style="@style/EditStyle" android:hint="Chia sẻ lý do, ví dụ: đi lại dễ hơn, làm việc tốt hơn..."/>
+            <ImageButton android:id="@+id/btnVoiceLyDo" style="@style/MicButtonStyle"/>
+        </LinearLayout>
+
+        <Button
+            android:id="@+id/btnHoanTat"
+            android:text="💚 Lưu thông tin &amp; xem tóm tắt"
+            android:backgroundTint="#81C784"
+            android:textColor="#fff"
+            android:textStyle="bold"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"/>
+    </LinearLayout>
+</ScrollView>

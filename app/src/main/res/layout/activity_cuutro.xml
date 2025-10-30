@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#FAFAFA">
+
+    <LinearLayout
+        android:orientation="vertical"
+        android:padding="24dp"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <TextView
+            android:text="🚨 CỨU TRỢ KHẨN CẤP\nXin chia sẻ vài thông tin để Trạm Lắng Nghe có thể hỗ trợ kịp thời nhất nhé."
+            android:textColor="#444"
+            android:textSize="18sp"
+            android:paddingBottom="24dp"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"/>
+
+        <TextView android:text="📍 Khu vực xảy ra sự cố" style="@style/LabelStyle"/>
+        <LinearLayout style="@style/FieldRow">
+            <EditText android:id="@+id/etKhuVuc" style="@style/EditStyle" android:hint="Ví dụ: Xã Tân Phú, huyện Châu Thành..."/>
+            <ImageButton android:id="@+id/btnVoiceKhuVuc" style="@style/MicButtonStyle"/>
+        </LinearLayout>
+
+        <TextView android:text="👨‍👩‍👧‍👦 Số lượng người/hộ bị ảnh hưởng" style="@style/LabelStyle"/>
+        <LinearLayout style="@style/FieldRow">
+            <EditText android:id="@+id/etSoNguoi" style="@style/EditStyle" android:hint="Ví dụ: 150 hộ dân"/>
+            <ImageButton android:id="@+id/btnVoiceSoNguoi" style="@style/MicButtonStyle"/>
+        </LinearLayout>
+
+        <TextView android:text="🆘 Nhu cầu cần trợ giúp khẩn cấp" style="@style/LabelStyle"/>
+        <LinearLayout style="@style/FieldRow">
+            <EditText android:id="@+id/etNhuCau" style="@style/EditStyle" android:hint="Ví dụ: Nơi ở, thức ăn, nước uống, chăn mền..."/>
+            <ImageButton android:id="@+id/btnVoiceNhuCau" style="@style/MicButtonStyle"/>
+        </LinearLayout>
+
+        <TextView android:text="🚗 Tình hình đường xá và giao thông" style="@style/LabelStyle"/>
+        <LinearLayout style="@style/FieldRow">
+            <EditText android:id="@+id/etDuongXa" style="@style/EditStyle" android:hint="Ví dụ: Đường ngập sâu, xe không vào được..."/>
+            <ImageButton android:id="@+id/btnVoiceDuongXa" style="@style/MicButtonStyle"/>
+        </LinearLayout>
+
+        <TextView android:text="📞 Thông tin liên lạc cán bộ địa phương/người đưa tin" style="@style/LabelStyle"/>
+        <LinearLayout style="@style/FieldRow">
+            <EditText android:id="@+id/etLienLac" style="@style/EditStyle" android:hint="Ví dụ: Anh Nam - 0909 123 456"/>
+            <ImageButton android:id="@+id/btnVoiceLienLac" style="@style/MicButtonStyle"/>
+        </LinearLayout>
+
+        <Button
+            android:id="@+id/btnHoanTat"
+            android:text="💚 Lưu thông tin &amp; xem tóm tắt"
+            android:backgroundTint="#81C784"
+            android:textColor="#fff"
+            android:textStyle="bold"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"/>
+    </LinearLayout>
+</ScrollView>
+

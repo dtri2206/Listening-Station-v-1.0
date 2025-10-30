@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#FAFAFA">
+
+    <LinearLayout
+        android:orientation="vertical"
+        android:padding="24dp"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <TextView
+            android:text="🎓 HỌC BỔNG\nEm xin phép hỏi vài điều để có thể kết nối hỗ trợ học tập tốt hơn ạ."
+            android:textColor="#444"
+            android:textSize="18sp"
+            android:paddingBottom="24dp"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"/>
+
+        <TextView android:text="🏫 Trường học" style="@style/LabelStyle"/>
+        <LinearLayout style="@style/FieldRow">
+            <EditText android:id="@+id/etTruong" style="@style/EditStyle" android:hint="Nhập tên trường"/>
+            <ImageButton android:id="@+id/btnVoiceTruong" style="@style/MicButtonStyle"/>
+        </LinearLayout>
+
+        <TextView android:text="📘 Kết quả học tập" style="@style/LabelStyle"/>
+        <LinearLayout style="@style/FieldRow">
+            <EditText android:id="@+id/etKetQua" style="@style/EditStyle" android:hint="Ví dụ: Học sinh giỏi"/>
+            <ImageButton android:id="@+id/btnVoiceKetQua" style="@style/MicButtonStyle"/>
+        </LinearLayout>
+
+        <TextView android:text="💵 Học phí trung bình mỗi năm" style="@style/LabelStyle"/>
+        <LinearLayout style="@style/FieldRow">
+            <EditText android:id="@+id/etHocPhi" style="@style/EditStyle" android:hint="Ví dụ: 5 triệu/năm"/>
+            <ImageButton android:id="@+id/btnVoiceHocPhi" style="@style/MicButtonStyle"/>
+        </LinearLayout>
+
+        <TextView android:text="🎟 Miễn giảm học phí" style="@style/LabelStyle"/>
+        <LinearLayout style="@style/FieldRow">
+            <EditText android:id="@+id/etMienGiam" style="@style/EditStyle" android:hint="Có/Không, hoặc mức miễn giảm"/>
+            <ImageButton android:id="@+id/btnVoiceMienGiam" style="@style/MicButtonStyle"/>
+        </LinearLayout>
+
+        <TextView android:text="👨‍👩‍👧 Nghề cha mẹ/người chăm sóc" style="@style/LabelStyle"/>
+        <LinearLayout style="@style/FieldRow">
+            <EditText android:id="@+id/etNgheChaMe" style="@style/EditStyle" android:hint="Ví dụ: Ba làm thợ hồ, mẹ nội trợ"/>
+            <ImageButton android:id="@+id/btnVoiceNgheChaMe" style="@style/MicButtonStyle"/>
+        </LinearLayout>
+
+        <TextView android:text="🤝 Khả năng chi trả của gia đình" style="@style/LabelStyle"/>
+        <LinearLayout style="@style/FieldRow">
+            <EditText android:id="@+id/etChiTra" style="@style/EditStyle" android:hint="Ví dụ: 3 triệu/năm"/>
+            <ImageButton android:id="@+id/btnVoiceChiTra" style="@style/MicButtonStyle"/>
+        </LinearLayout>
+
+        <Button
+            android:id="@+id/btnHoanTat"
+            android:text="💚 Lưu thông tin &amp; xem tóm tắt"
+            android:backgroundTint="#81C784"
+            android:textColor="#fff"
+            android:textStyle="bold"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"/>
+
+    </LinearLayout>
+</ScrollView>
+

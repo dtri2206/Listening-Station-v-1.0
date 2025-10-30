@@ -1,0 +1,114 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#FAFAFA">
+
+    <LinearLayout
+        android:orientation="vertical"
+        android:padding="24dp"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <TextView
+            android:text="🌿 GIÚP NGƯỜI CHẠY THẬN\nEm là Trợ lý Trạm Lắng Nghe, xin phép hỏi một vài điều để kết nối hỗ trợ tốt hơn ạ."
+            android:textColor="#444"
+            android:textSize="18sp"
+            android:paddingBottom="24dp"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"/>
+
+        <!-- Bệnh viện -->
+        <TextView android:text="🏥 Bệnh viện chạy thận" style="@style/LabelStyle"/>
+        <LinearLayout style="@style/FieldRow">
+            <EditText android:id="@+id/etBenhVien" style="@style/EditStyle" android:hint="Nhập tên bệnh viện" />
+            <ImageButton android:id="@+id/btnVoiceBenhVien" style="@style/MicButtonStyle"/>
+        </LinearLayout>
+
+        <TextView android:text="📅 Số năm chạy thận" style="@style/LabelStyle"/>
+        <LinearLayout style="@style/FieldRow">
+            <EditText android:id="@+id/etSoNam" style="@style/EditStyle" android:hint="Ví dụ: 5 năm"/>
+            <ImageButton android:id="@+id/btnVoiceSoNam" style="@style/MicButtonStyle"/>
+        </LinearLayout>
+
+        <TextView android:text="🕒 Thời gian chạy thận (ca chạy)" style="@style/LabelStyle"/>
+        <LinearLayout style="@style/FieldRow">
+            <EditText android:id="@+id/etThoiGianCa" style="@style/EditStyle" android:hint="Ví dụ: Sáng thứ 2-4-6"/>
+            <ImageButton android:id="@+id/btnVoiceThoiGianCa" style="@style/MicButtonStyle"/>
+        </LinearLayout>
+
+        <TextView android:text="🧬 Bệnh lý khác (nếu có)" style="@style/LabelStyle"/>
+        <LinearLayout style="@style/FieldRow">
+            <EditText android:id="@+id/etBenhLyKhac" style="@style/EditStyle" android:hint="Nhập nếu có"/>
+            <ImageButton android:id="@+id/btnVoiceBenhLyKhac" style="@style/MicButtonStyle"/>
+        </LinearLayout>
+
+        <TextView android:text="🚗 Di chuyển đến bệnh viện" style="@style/LabelStyle"/>
+        <LinearLayout style="@style/FieldRow">
+            <EditText android:id="@+id/etDiChuyen" style="@style/EditStyle" android:hint="Ví dụ: 30 phút, đi xe máy"/>
+            <ImageButton android:id="@+id/btnVoiceDiChuyen" style="@style/MicButtonStyle"/>
+        </LinearLayout>
+
+        <TextView android:text="💰 Chi phí bệnh viện mỗi tháng" style="@style/LabelStyle"/>
+        <LinearLayout style="@style/FieldRow">
+            <EditText android:id="@+id/etChiPhiBV" style="@style/EditStyle" android:hint="Nhập chi phí BV"/>
+            <ImageButton android:id="@+id/btnVoiceChiPhiBV" style="@style/MicButtonStyle"/>
+        </LinearLayout>
+
+        <TextView android:text="💊 Chi phí thuốc ngoài BV" style="@style/LabelStyle"/>
+        <LinearLayout style="@style/FieldRow">
+            <EditText android:id="@+id/etThuocNgoai" style="@style/EditStyle" android:hint="Nếu có, nhập số tiền"/>
+            <ImageButton android:id="@+id/btnVoiceThuocNgoai" style="@style/MicButtonStyle"/>
+        </LinearLayout>
+
+        <TextView android:text="🍚 Chi phí ăn uống, đi lại, thuê nhà" style="@style/LabelStyle"/>
+        <LinearLayout style="@style/FieldRow">
+            <EditText android:id="@+id/etAnO" style="@style/EditStyle" android:hint="Nếu có, nhập chi phí"/>
+            <ImageButton android:id="@+id/btnVoiceAnO" style="@style/MicButtonStyle"/>
+        </LinearLayout>
+
+        <TextView android:text="🤝 Trợ cấp hàng tháng" style="@style/LabelStyle"/>
+        <LinearLayout style="@style/FieldRow">
+            <EditText android:id="@+id/etTroCap" style="@style/EditStyle" android:hint="Ví dụ: 500.000đ/tháng"/>
+            <ImageButton android:id="@+id/btnVoiceTroCap" style="@style/MicButtonStyle"/>
+        </LinearLayout>
+
+        <Button
+            android:id="@+id/btnHoanTat"
+            android:text="💚 Lưu thông tin &amp; xem tóm tắt"
+            android:backgroundTint="#81C784"
+            android:textColor="#fff"
+            android:textStyle="bold"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"/>
+
+        <!-- Chat popup -->
+        <LinearLayout
+            android:id="@+id/chatPopup"
+            android:orientation="vertical"
+            android:visibility="gone"
+            android:background="#FFFFFF"
+            android:elevation="6dp"
+            android:padding="8dp"
+            android:layout_width="match_parent"
+            android:layout_height="200dp"
+            android:layout_marginTop="16dp">
+
+            <ScrollView
+                android:id="@+id/chatScroll"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent">
+
+                <TextView
+                    android:id="@+id/tvChatLog"
+                    android:textColor="#333"
+                    android:textSize="15sp"
+                    android:lineSpacingExtra="4dp"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"/>
+            </ScrollView>
+        </LinearLayout>
+
+    </LinearLayout>
+</ScrollView>
